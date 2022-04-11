@@ -1,7 +1,7 @@
 ================================== ================================== ===========================================
 ``relaton-data-*``                 Gem responsible                    Authoritative source(s) used
 ================================== ================================== ===========================================
-**ids**                            relaton-ietf                       IETF rsync endpoint `rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids`
+**ids**                            relaton-ietf                       IETF rsync endpoint (`rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids`)
 **rfcs**                           relaton-ietf                       IETF index page https://www.rfc-editor.org/rfc-index.xml
 (another repo)                     (another gem)                      (another source)
 ================================== ================================== ===========================================
