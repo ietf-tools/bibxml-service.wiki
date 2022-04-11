@@ -1,8 +1,8 @@
 ================================== ================================== ===========================================
 ``relaton-data-*``                 Gem responsible                    Authoritative source(s) used
 ================================== ================================== ===========================================
-**ids**                            relaton-ietf                       Datatracker API (to be confirmed; I don’t see any mentions of Datatracker in https://github.com/relaton/relaton-ietf/search?q=datatracker)
-**rfcs**                           relaton-ietf                       IETF rsync endpoint (to be confirmed)
+**ids**                            relaton-ietf                       IETF rsync endpoint `rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids`
+**rfcs**                           relaton-ietf                       IETF index page https://www.rfc-editor.org/rfc-index.xml
 (another repo)                     (another gem)                      (another source)
 ================================== ================================== ===========================================
 
