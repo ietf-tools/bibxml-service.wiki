@@ -4,3 +4,5 @@ Relaton repo                       Gem responsible                    Authoritat
 relaton-ids                        relaton-ietf                       Datatracker API (to be confirmed)
 (another repo)                     (another gem)                      (another source)
 ================================== ================================== ===========================================
+
+Help on RST table syntax: https://docutils.sourceforge.io/docs/user/rst/quickref.html#tables
