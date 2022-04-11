@@ -2,7 +2,7 @@
 ``relaton-data-*``                 Gem responsible                    Authoritative source(s) used
 ================================== ================================== ===========================================
 **ids**                            relaton-ietf                       IETF rsync endpoint (`rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids`)
-**rfcs**                           relaton-ietf                       IETF index page https://www.rfc-editor.org/rfc-index.xml
+**rfcs**                           relaton-ietf                       IETF index page (https://www.rfc-editor.org/rfc-index.xml) the page contains document's identifiers only. Documents are fetched from the https://github.com/relaton/relaton-data-ietf repository, which is copy of all the documents from https://xml2rfc.tools.ietf.org/public/rfc/{BIBXML}/ (where BIBXML is one of bibxml, bibxml2, bibxml3, bibxml4, bibxml5, bibxml6, or bibxml-rfcsubseries)
 (another repo)                     (another gem)                      (another source)
 ================================== ================================== ===========================================
 
