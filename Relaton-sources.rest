@@ -1,0 +1,6 @@
+================= ================= ===========================================
+Relaton repo      Gem responsible   Authoritative source(s) used
+================= ================= ===========================================
+relaton-ids       relaton-ietf      Datatracker API (to be confirmed)
+(another repo)    (another gem)     (another source)
+================= ================= ===========================================
