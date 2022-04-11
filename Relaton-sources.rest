@@ -1,7 +1,7 @@
 ================================== ================================== ===========================================
 Relaton repo                       Gem responsible                    Authoritative source(s) used
 ================================== ================================== ===========================================
-relaton-ids                        relaton-ietf                       Datatracker API (to be confirmed)
+relaton-ids                        relaton-ietf                       Datatracker API (to be confirmed; I don’t see any mentions of Datatracker in https://github.com/relaton/relaton-ietf/search?q=datatracker)
 (another repo)                     (another gem)                      (another source)
 ================================== ================================== ===========================================
 
