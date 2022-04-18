@@ -9,7 +9,7 @@
 **w3c**                            relaton-w3c                        TODO: Where is `this directory <https://github.com/relaton/relaton-w3c/tree/main/data>`_ obtained?
 **ieee**                           relaton-ieee                       TODO: Where is `ieee-rawbib <https://github.com/relaton/relaton-ieee/blob/2454aeaac35a60a4c1cd29579fbdb7785c0e1775/lib/relaton_ieee/data_fetcher.rb#L57-L71>`_ obtained?
 **nist**                           relaton-nist                       https://github.com/usnistgov/NIST-Tech-Pubs (`code <https://github.com/relaton/relaton-nist/blob/2978f37c508eda5b8b4c57fbb94d79edac9579c6/lib/relaton_nist/data_fetcher.rb#L17>`_)
-**misc**                           N/A                                https://github.com/ietf-ribose/bibxml-data-misc, static (copied in advance & not updated anymore)
+**misc**                           N/A                                https://github.com/ietf-ribose/bibxml-data-misc, static (copied in advance from xml2rfc tools & not updated anymore)
 **3gpp**                           relaton-3gpp                       TODO: Where does `status_smg_3GPP.mdb <https://github.com/relaton/relaton-3gpp/blob/613e4c641cc1093125082d89cfa38618cfa9ccfd/lib/relaton_3gpp/data_fetcher.rb#L45-L50>`_ come from?
 ================================== ================================== ===========================================
 
