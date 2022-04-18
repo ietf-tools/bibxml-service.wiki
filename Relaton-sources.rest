@@ -1,5 +1,5 @@
 ================================== ================================== ===========================================
-``relaton-data-*``                 Gem responsible                    Authoritative source(s) used,
+``relaton-data-*``                 Gem                                Authoritative source(s) used,
                                    (source in Relaton organization)   for the purposes of BibXML service
 ================================== ================================== ===========================================
 **ids**                            relaton-ietf                       IETF rsync endpoint (``rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids``)
