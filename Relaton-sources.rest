@@ -8,7 +8,7 @@
 **misc**                           N/A                                https://github.com/ietf-ribose/bibxml-data-misc, static (copied in advance from xml2rfc tools & not updated anymore)
 **3gpp**                           relaton-3gpp                       ``ftp://www.3gpp.org/Information/Databases/Spec_Status/[latest *.zip]`` (see https://github.com/relaton/relaton-3gpp/issues/3)
 **iana**                           relaton-iana                       https://github.com/ietf-ribose/iana-registries ← mirrors ``rsync.iana.org::assignments``
-**ieee**                           relaton-ieee                       ``https://github.com/ietf-ribose/ieee-rawbib`` ← mirrors what? TODO @ronaldtse
+**ieee**                           relaton-ieee                       https://github.com/ietf-ribose/ieee-rawbib ← mirrors what? TODO @ronaldtse
 **nist**                           relaton-nist                       https://github.com/usnistgov/NIST-Tech-Pubs (`code <https://github.com/relaton/relaton-nist/blob/2978f37c508eda5b8b4c57fbb94d79edac9579c6/lib/relaton_nist/data_fetcher.rb#L17>`_)
 **w3c**                            relaton-w3c                        The `data directory <https://github.com/relaton/relaton-w3c/tree/main/data>`_ was provided by Ronald (https://github.com/relaton/relaton-w3c/issues/15). TODO @ronaldtse: is 3GPP data periodically updated and where was is taken from?
 ================================== ================================== ===========================================
