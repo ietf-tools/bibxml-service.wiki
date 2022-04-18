@@ -5,8 +5,8 @@
 **rfcs**                           relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml
 **rfcsubseries**                   relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml
 **iana**                           relaton-iana                       https://github.com/ietf-ribose/iana-registries ← mirrors ``rsync.iana.org::assignments``
-**w3c**                            relaton-w3c                        ?
-**ieee**                           relaton-ieee                       Where is `this directory <https://github.com/relaton/relaton-w3c/tree/main/data>`_ obtained?
+**w3c**                            relaton-w3c                        TODO: Where is `this directory <https://github.com/relaton/relaton-w3c/tree/main/data>`_ obtained?
+**ieee**                           relaton-ieee                       ?
 **nist**                           relaton-nist                       https://github.com/usnistgov/NIST-Tech-Pubs (`code <https://github.com/relaton/relaton-nist/blob/2978f37c508eda5b8b4c57fbb94d79edac9579c6/lib/relaton_nist/data_fetcher.rb#L17>`_)
 (another repo)                     (another gem)                      (another source)
 ================================== ================================== ===========================================
