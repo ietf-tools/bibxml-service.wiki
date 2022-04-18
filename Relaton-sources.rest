@@ -3,8 +3,8 @@
                                    (source in Relaton organization)   for the purposes of BibXML service
 ================================== ================================== ===========================================
 **ids**                            relaton-ietf                       IETF rsync endpoint (``rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids``)
-**rfcs**                           relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml
-**rfcsubseries**                   relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml
+**rfcs**                           relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml (TODO: need to confirm xml2rfc.tools.ietf.org is never used when compiling relaton-data repositories)
+**rfcsubseries**                   relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml (TODO: need to confirm xml2rfc.tools.ietf.org is never used when compiling relaton-data repositories)
 **iana**                           relaton-iana                       https://github.com/ietf-ribose/iana-registries ← mirrors ``rsync.iana.org::assignments``
 **w3c**                            relaton-w3c                        TODO: Where is `this directory <https://github.com/relaton/relaton-w3c/tree/main/data>`_ obtained?
 **ieee**                           relaton-ieee                       TODO: Where is `ieee-rawbib <https://github.com/relaton/relaton-ieee/blob/2454aeaac35a60a4c1cd29579fbdb7785c0e1775/lib/relaton_ieee/data_fetcher.rb#L57-L71>`_ obtained?
