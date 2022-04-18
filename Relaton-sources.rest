@@ -1,6 +1,6 @@
 ================================== ================================== ===========================================
-``relaton-data-*``                 Gem                                Authoritative source(s) used,
-                                   (source in Relaton organization)   for the purposes of BibXML service
+``relaton-data-*``                 Gem                                Authoritative source(s) used
+                                   (source in Relaton organization)   to build Relaton data repos
 ================================== ================================== ===========================================
 **ids**                            relaton-ietf                       IETF rsync endpoint (``rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids``)
 **rfcs**                           relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml
