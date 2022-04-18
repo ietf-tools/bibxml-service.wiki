@@ -5,6 +5,9 @@
 **rfcs**                           relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml
 **rfcsubseries**                   relaton-ietf                       Parsed XML from https://www.rfc-editor.org/rfc-index.xml
 **iana**                           relaton-iana                       https://github.com/ietf-ribose/iana-registries ← mirrors ``rsync.iana.org::assignments``
+**w3c**                            relaton-w3c                        ?
+**ieee**                           relaton-ieee                       ?
+**nist**                           relaton-nist                       ?
 (another repo)                     (another gem)                      (another source)
 ================================== ================================== ===========================================
 
