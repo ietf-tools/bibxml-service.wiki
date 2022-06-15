@@ -1,3 +1,6 @@
+Relaton sources
+===============
+
 ================================== ================================== ===========================================
 ``relaton-data-*``                 Gem                                Authoritative source(s) used
                                    (source in Relaton organization)   to build Relaton data repos
@@ -14,3 +17,8 @@
 ================================== ================================== ===========================================
 
 Help on RST table syntax: https://docutils.sourceforge.io/docs/user/rst/quickref.html#tables
+
+xml2rfc mirror archive
+======================
+
+https://github.com/ietf-ribose/bibxml-data-archive/ is synced via xml2rfc.tools.ietf.org::xml2rfc.bibxml, and (WIP) contains both original XML files and “sidecar” YAML files describing how they map to Relaton resources.
