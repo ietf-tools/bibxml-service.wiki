@@ -13,7 +13,11 @@ Relaton sources
 **iana**                           relaton-iana                       https://github.com/ietf-ribose/iana-registries ← mirrors ``rsync.iana.org::assignments``
 **ieee**                           relaton-ieee                       https://github.com/ietf-ribose/ieee-rawbib (private repo) ← mirrors ``ietfuser@rsync.ietf.org::ieee-rawbib``
 **nist**                           relaton-nist                       https://github.com/usnistgov/NIST-Tech-Pubs (`code <https://github.com/relaton/relaton-nist/blob/2978f37c508eda5b8b4c57fbb94d79edac9579c6/lib/relaton_nist/data_fetcher.rb#L17>`_)
-**w3c**                            relaton-w3c                        http://www.w3.org/2002/01/tr-automation/tr.rdf (https://github.com/relaton/relaton-w3c/issues/15)
+**w3c**                            relaton-w3c                        current: http://www.w3.org/2002/01/tr-automation/tr.rdf
+
+                                                                      historic ``tr.rdf`` (2002~): https://github.com/relaton/w3c-tr-archive
+
+                                                                      data prior to ``tr.rdf``, from bibxml2 (pre-2002): https://github.com/relaton/relaton-w3c/issues/15
 ================================== ================================== ===========================================
 
 Help on RST table syntax: https://docutils.sourceforge.io/docs/user/rst/quickref.html#tables
