@@ -10,8 +10,8 @@ Relaton sources
 **rfcsubseries**     `relaton-ietf <https://github.com/relaton/relaton-ietf>`_ Daily 15:01Z     Parsed XML from https://www.rfc-editor.org/rfc-index.xml
 **misc**             N/A                                                       Daily 15:01Z     https://github.com/ietf-ribose/bibxml-data-misc, static (copied in advance from xml2rfc tools & not updated anymore)
 **3gpp**             `relaton-3gpp <https://github.com/relaton/relaton-3gpp>`_ Daily 15:01Z     ``ftp://www.3gpp.org/Information/Databases/Spec_Status/[latest *.zip]`` (see https://github.com/relaton/relaton-3gpp/issues/3)
-**iana**             `relaton-iana <https://github.com/relaton/relaton-iana>`_ Daily 15:01Z     https://github.com/ietf-ribose/iana-registries ← mirrors ``rsync.iana.org::assignments``
-**ieee**             `relaton-ieee <https://github.com/relaton/relaton-ieee>`_ Daily 15:01Z     https://github.com/ietf-ribose/ieee-rawbib (private repo) ← mirrors ``ietfuser@rsync.ietf.org::ieee-rawbib``
+**iana**             `relaton-iana <https://github.com/relaton/relaton-iana>`_ Daily 15:01Z     https://github.com/ietf-tools/iana-registries ← mirrors ``rsync.iana.org::assignments``
+**ieee**             `relaton-ieee <https://github.com/relaton/relaton-ieee>`_ Daily 15:01Z     https://github.com/ietf-tools/ieee-rawbib (private repo) ← mirrors ``ietfuser@rsync.ietf.org::ieee-rawbib``
 **nist**             `relaton-nist <https://github.com/relaton/relaton-nist>`_ Daily 15:01Z     https://github.com/usnistgov/NIST-Tech-Pubs (`code <https://github.com/relaton/relaton-nist/blob/2978f37c508eda5b8b4c57fbb94d79edac9579c6/lib/relaton_nist/data_fetcher.rb#L17>`_)
 **w3c**              `relaton-w3c <https://github.com/relaton/relaton-w3c>`_   Daily 15:01Z     current: http://www.w3.org/2002/01/tr-automation/tr.rdf
 
