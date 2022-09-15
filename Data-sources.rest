@@ -8,7 +8,7 @@ Relaton sources
 **ids**              `relaton-ietf <https://github.com/relaton/relaton-ietf>`_ Daily 15:01Z     IETF rsync endpoint (``rsync -avcizxL rsync.ietf.org::bibxml-ids ./bibxml-ids``)
 **rfcs**             `relaton-ietf <https://github.com/relaton/relaton-ietf>`_ Daily 15:01Z     Parsed XML from https://www.rfc-editor.org/rfc-index.xml
 **rfcsubseries**     `relaton-ietf <https://github.com/relaton/relaton-ietf>`_ Daily 15:01Z     Parsed XML from https://www.rfc-editor.org/rfc-index.xml
-**misc**             N/A                                                       Daily 15:01Z     https://github.com/ietf-ribose/bibxml-data-misc, static (copied in advance from xml2rfc tools & not updated anymore)
+**misc**             N/A                                                       Daily 15:01Z     https://github.com/ietf-tools/bibxml-data-misc, static (copied in advance from xml2rfc tools & not updated anymore)
 **3gpp**             `relaton-3gpp <https://github.com/relaton/relaton-3gpp>`_ Daily 15:01Z     ``ftp://www.3gpp.org/Information/Databases/Spec_Status/[latest *.zip]`` (see https://github.com/relaton/relaton-3gpp/issues/3)
 **iana**             `relaton-iana <https://github.com/relaton/relaton-iana>`_ Daily 15:01Z     https://github.com/ietf-tools/iana-registries ← mirrors ``rsync.iana.org::assignments``
 **ieee**             `relaton-ieee <https://github.com/relaton/relaton-ieee>`_ Daily 15:01Z     https://github.com/ietf-tools/ieee-rawbib (private repo) ← mirrors ``ietfuser@rsync.ietf.org::ieee-rawbib``
